@@ -1,0 +1,13 @@
+<?php
+define('ROOT', dirname(__FILE__, 2));
+
+define('SERVER_NAME', 'localhost');
+define('USERNAME', 'ftp_user');
+define('PASSWORD', 'shiperDodo@3306');
+define('DB_NAME', 'siteManager');
+define('SETTING_CAPTCHA', 0);
+
+if(SETTING_CAPTCHA == 1){
+    define('SECRET_KEY_CAPTCHA', '6LdWgDwqAAAAAC-WAA_c7Nv-Lg5PYI0vHX7mU_zy');
+    define('SITE_KEY_CAPTCHA', '6LdWgDwqAAAAAB0cKiuQ0BnQboblCz3FpL1Wp1Hf');
+}

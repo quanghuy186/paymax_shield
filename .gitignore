@@ -1,0 +1,7 @@
+.htaccess
+config/config.php
+logs/
+site_a_c_db/site_c/logs
+.ssh/
+.viminfo
+.gitconfig
